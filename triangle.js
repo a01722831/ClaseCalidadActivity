@@ -13,7 +13,7 @@ function clasificarTriangulo(a, b, c) {
   if (a === b && b === c) {
     return 'Equilatero';
   } else if (a === b || b === c || a === c) {
-    return 'Isosceles';
+    return 'Isósceles';
   } else {
     return 'Escaleno';
   }
