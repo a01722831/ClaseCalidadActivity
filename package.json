@@ -1,0 +1,12 @@
+{
+  "name": "actividad-triangulos",
+  "version": "1.0.0",
+  "description": "Clasificacion de triangulos con Jest",
+  "main": "triangle.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
